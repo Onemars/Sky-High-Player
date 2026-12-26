@@ -22,6 +22,8 @@
 
 Sky High Player is a free IPTV player for Android TVs, phones and tablets. Bring your own M3U playlist. The app comes without channels, ads or paid features.
 
+**Telegram** · [News and updates](https://t.me/skyhighplayer) · [Community chat](https://t.me/skyhighplayerdev)
+
 **Adding a playlist**
 
 1. On first launch, choose **IPTV** if prompted. Name your playlist and select **Save**.
@@ -41,6 +43,8 @@ Missed the start of a show? Open the TV guide and pick a past program marked **C
 ## Русский
 
 Sky High Player — бесплатный IPTV-плеер для телевизоров, телефонов и планшетов на Android. Для просмотра понадобится ваш плейлист. В приложении нет встроенных каналов, рекламы и платных функций.
+
+**Telegram** · [Новости и обновления](https://t.me/skyhighplayer) · [Чат о плеере](https://t.me/skyhighplayerdev)
 
 **Как добавить плейлист**
 
