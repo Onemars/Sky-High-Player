@@ -12,11 +12,6 @@
 </p>
 
 <p align="center">
-  <sub>The APK in the file list is an older build (0.0.0.8). Use the download link above for 0.0.1.0.<br>
-  В списке файлов оставили прошлую версию 0.0.0.8. Чтобы скачать 0.0.1.0, нажмите на ссылку выше.</sub>
-</p>
-
-<p align="center">
   <a href="#english">English</a>　·　<a href="#русский">Русский</a>　·　<a href="https://sky-high.media/player/guide/">Full guide · Инструкция</a>
 </p>
 
